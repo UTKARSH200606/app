@@ -44,6 +44,15 @@ Build a Valentine's special website with:
 ## What's Been Implemented (Dec 6, 2025)
 
 ### Frontend (Completed)
+✅ **Valentine's Proposal** (`/app/frontend/src/components/Home.jsx`)
+   - Fun "Will you be my Valentine?" interactive prompt
+   - "No" button that runs away when hovered/clicked
+   - Sad messages that appear when trying to click "No" ("You're breaking my heart...", "I'll be so lonely...", etc.)
+   - "Yes" button that grows bigger with each "No" attempt
+   - Counter showing number of "No" attempts (with funny message after 3 attempts)
+   - Hearts celebration animation when "Yes" is clicked
+   - Seamless transition to main page after accepting
+
 ✅ **Home Page** (`/app/frontend/src/components/Home.jsx`)
    - Romantic hero section with gradient background
    - Interactive heart animations on click
