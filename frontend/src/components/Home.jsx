@@ -232,11 +232,11 @@ const Home = () => {
 
           {/* CTA Button */}
           <Button
-            onClick={() => navigate('/gifts')}
+            onClick={() => navigate('/find-my-heart')}
             className="bg-gradient-to-r from-red-500 to-pink-500 hover:from-red-600 hover:to-pink-600 text-white text-xl px-12 py-8 rounded-full shadow-2xl transform transition-all duration-300 hover:scale-110 hover:shadow-pink-500/50"
           >
             <Heart className="mr-3" size={24} fill="currentColor" />
-            Browse Gift Ideas
+            Find My Heart
             <Heart className="ml-3" size={24} fill="currentColor" />
           </Button>
 
